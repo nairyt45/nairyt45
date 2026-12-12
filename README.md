@@ -14,10 +14,13 @@
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20LEARNING-8B5CF6?style=flat-square"/>
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/MINDSET-BUILD%20%26%20INNOVATE-27272A?style=flat-square"/>
-![Nairyt Premium Banner](assets/nairyt-premium-banner.svg)
 
 
 </div>
+
+<p align="center">
+  <img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner">
+</p>
 
 ---
 
