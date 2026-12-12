@@ -73,8 +73,8 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=Mini-CRM&theme=transparent&hide_border=true&title_color=A78BFA" alt="Mini CRM Project"/>
 </a>
 
-<a href="https://nairyt45.github.io/business-web/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=business-web&theme=transparent&hide_border=true&title_color=A78BFA" alt="Business Website Project"/>
+<a href="https://nairyt45.github.io/FUTURE_FS_01/">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=business-web&theme=transparent&hide_border=true&title_color=A78BFA" alt="My Portfoilo"/>
 </a>
 
 </div>
