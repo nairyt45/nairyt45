@@ -1,7 +1,9 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D12&height=180&section=header&text=NAIRYT%20KUNDU&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=FULL-STACK%20DEVELOPER%20%7C%20TECH%20INNOVATOR&descSize=15&descColor=A78BFA&descAlignY=68&animation=fadeIn" width="100%"/>
 
+<br/>
 
 <a href="https://github.com/nairyt45">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies;Turning+Ideas+Into+Real+Projects;Learn+%7C+Build+%7C+Innovate" alt="Typing SVG" />
@@ -16,13 +18,16 @@
 
 </div>
 
-<p align="center">
-  <img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner">
-</p>
 
 <p align="center">
   <img src="./assets/nairyt-premium-logo.svg" width="120" alt="Nairyt Logo">
 </p>
+
+<p align="center">
+  <img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner">
+</p>
+
+
 
 ---
 
