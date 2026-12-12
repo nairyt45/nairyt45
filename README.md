@@ -1,11 +1,10 @@
+ <div align="center">
 
-<div align="center">
+<img src="./assets/nairyt-premium-logo.svg" width="65" alt="Nairyt Logo" />
 
-<h1 align="center">NAIRYT KUNDU</h1>
+<h1>NAIRYT KUNDU</h1>
 
-<h3 align="center">
-  Full-Stack Developer | Tech Innovator
-</h3>
+<h3>Full-Stack Developer | Tech Innovator</h3>
 
 <a href="https://github.com/nairyt45">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies;Turning+Ideas+Into+Real+Projects;Learn+%7C+Build+%7C+Innovate" alt="Typing SVG" />
@@ -17,25 +16,15 @@
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/MINDSET-BUILD%20%26%20INNOVATE-27272A?style=flat-square"/>
 
+<br/><br/>
+
+<img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner"/>
 
 </div>
-
-
-<p align="center">
-  <img src="./assets/nairyt-premium-logo.svg" width="75" alt="NK Logo">
-</p>
-
-<p align="center">
-  <img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner">
-</p>
-
-
 
 ---
 
 ## `01` &nbsp; About Me
-
-<img align="right" width="150" src="https://github.com/user-attachments/assets/"/>
 
 Hi, I'm **Nairyt Kundu**, an MCA student and aspiring Full-Stack Developer passionate about building modern, practical, and innovative technology.
 
@@ -47,8 +36,6 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
 - 🔧 Interested in IoT and Hardware Innovation
 - 🚀 Building projects that solve real-world problems
 - 🎯 My goal is to become a skilled developer and technology innovator
-
-<br clear="right"/>
 
 ---
 
@@ -77,11 +64,11 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
 <div align="center">
 
 <a href="https://future-fs-02-mu-bice.vercel.app/">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=Mini-CRM&theme=transparent&hide_border=true&title_color=A78BFA" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=Mini-CRM&theme=transparent&hide_border=true&title_color=A78BFA" alt="Mini CRM Project"/>
 </a>
 
 <a href="https://nairyt45.github.io/business-web/">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=business-web&theme=transparent&hide_border=true&title_color=A78BFA" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=business-web&theme=transparent&hide_border=true&title_color=A78BFA" alt="Business Website Project"/>
 </a>
 
 </div>
@@ -105,13 +92,13 @@ A productivity-focused study tracking application featuring daily goals, study s
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nairyt45&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A78BFA&icon_color=A78BFA&text_color=E4E4E7&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nairyt45&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A78BFA&icon_color=A78BFA&text_color=E4E4E7&rank_icon=github" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nairyt45&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A78BFA&text_color=E4E4E7"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nairyt45&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A78BFA&text_color=E4E4E7" alt="Top Languages"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=nairyt45&theme=transparent&hide_border=true&background=0D0D12&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=nairyt45&theme=transparent&hide_border=true&background=0D0D12&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" alt="GitHub Streak"/>
 
 </div>
 
@@ -141,7 +128,7 @@ A productivity-focused study tracking application featuring daily goals, study s
 
 ### `Code • Create • Innovate`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1033,100:09090B&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1033,100:09090B&height=100&section=footer" width="100%" alt="Footer"/>
 
 <sub>Building today. Innovating tomorrow.</sub>
 
