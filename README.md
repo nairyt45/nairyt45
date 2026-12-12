@@ -22,6 +22,10 @@
   <img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner">
 </p>
 
+<p align="center">
+  <img src="./assets/nairyt-premium-logo.svg" width="120" alt="Nairyt Logo">
+</p>
+
 ---
 
 ## `01` &nbsp; About Me
