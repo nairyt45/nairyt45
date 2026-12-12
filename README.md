@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/MINDSET-BUILD%20%26%20INNOVATE-27272A?style=flat-square"/>
 ![Nairyt Premium Banner](assets/nairyt-premium-banner.svg)
-![Nairyt Premium Logo](assets/nairyt-premium-logo.svg)
+
 
 </div>
 
