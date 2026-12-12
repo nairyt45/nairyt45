@@ -14,6 +14,8 @@
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20LEARNING-8B5CF6?style=flat-square"/>
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/MINDSET-BUILD%20%26%20INNOVATE-27272A?style=flat-square"/>
+<img src="assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Kundu Premium Banner"/>
+<img src="assets/nairyt-premium-logo.svg" width="100%" alt="Nairyt Kundu Premium Logo"/>
 
 </div>
 
