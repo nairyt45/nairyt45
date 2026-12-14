@@ -1,168 +1,141 @@
 
-
 <div align="center">
 
-<img src="./assets/nairyt-premium-logo.svg" width="65" alt="Nairyt Logo"/>
+<img src="./assets/logo.svg" width="110" alt="Nairyt Kundu Logo"/>
 
-<h1>NAIRYT KUNDU</h1>
+# ✦ Nairyt Kundu
 
-<h3>Full-Stack Developer | Tech Innovator</h3>
+### Full-Stack Developer | MCA Student | AI Enthusiast
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Exploring+AI+%26+Generative+AI;Turning+Ideas+Into+Real+Projects;Learning+Today%2C+Building+Tomorrow" alt="Typing SVG"/>
+
+<p>
 <a href="https://github.com/nairyt45">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies;Turning+Ideas+Into+Real+Projects;Learn+%7C+Build+%7C+Innovate" alt="Typing SVG"/>
+<img src="https://img.shields.io/badge/GitHub-nairyt45-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/Exploring-AI%20%26%20Cloud-2563EB?style=for-the-badge" alt="AI and Cloud"/>
+</p>
 
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20LEARNING-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUS-FULL--STACK-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-BUILD%20%26%20INNOVATE-27272A?style=flat-square"/>
-
-<br/><br/>
-
-<img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Premium Banner"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=nairyt45&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="./assets/banner.svg" width="100%" alt="Nairyt Kundu Premium Banner"/>
 
 </div>
 
 ---
 
-## `01` About Me
+## `01` — About Me
 
-Hi, I'm **Nairyt Kundu**, an MCA student and aspiring Full-Stack Developer passionate about building modern, practical, and innovative technology.
+```text
+🎓 MCA Student at UEM–IEM, New Town, Kolkata
+💻 Full-Stack Developer passionate about building modern applications
+🤖 Exploring Artificial Intelligence, Generative AI & Data Analytics
+☁️ Learning Cloud Technologies and AWS
+🔌 Interested in IoT, ESP32 and real-world hardware innovation
+🚀 Focused on creating practical projects and continuously improving
+```
 
-I enjoy turning ideas into real-world applications, exploring emerging technologies, and continuously improving my development skills.
-
-- 🎓 Pursuing MCA at UEM–IEM, Kolkata
-- 💻 Focused on Full-Stack Web Development
-- 🌱 Exploring AI, Cloud Computing & Data Analytics
-- 🔧 Interested in IoT and Hardware Innovation
-- 🚀 Building projects that solve real-world problems
-- 🎯 Aspiring to become a skilled developer and technology innovator
+I enjoy turning ideas into useful digital products, learning new technologies, and solving real-world problems through software and hardware.
 
 ---
 
-## `02` Tech Arsenal
+## `02` — Tech Arsenal
 
 <div align="center">
 
 ### Frontend
-
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" alt="Frontend Skills"/>
 
 ### Backend & Database
-
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,mysql&theme=dark" alt="Backend Skills"/>
 
 ### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,aws&theme=dark" alt="Tools and Technologies"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,linux&theme=dark" alt="Tools"/>
 
 </div>
 
 ---
 
-## `03` Featured Projects
+## `03` — Featured Projects
 
 <div align="center">
+
+### 💼 Mini CRM
+A web-based customer relationship management project focused on organizing customer information and business workflows.
 
 <a href="https://future-fs-02-mu-bice.vercel.app/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=Mini-CRM&theme=transparent&hide_border=true&title_color=A78BFA" alt="Mini CRM Project"/>
+<img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel" alt="Mini CRM Live"/>
 </a>
 
-<a href="https://nairyt45.github.io/FUTURE_FS_01/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nairyt45&repo=business-web&theme=transparent&hide_border=true&title_color=A78BFA" alt="My Portfoilo"/>
-</a>
+### 🌐 Business Website
+A responsive business website built to provide a clean layout, modern design and accessible user experience.
 
-</div>
+<a href="https://nairyt45.github.io/business-web/">
+<img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome" alt="Business Website Live"/>
+</a>
 
 ### 📚 Smart Study Tracker
+A personal productivity application for tracking study time, daily goals and study streaks, with a dashboard for visualizing progress.
 
-A productivity-focused study tracking application featuring:
-
-- Daily study goals
-- Study streak tracking
-- Progress analytics
-- Personalized dashboard
-- Local storage-based data management
-
-### 💡 Future Project Exploration
-
-- AI-powered web applications
-- Smart productivity systems
-- Innovative IoT & hardware projects
-- Real-world software solutions
-
----
-
-## `04` Currently Learning
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Analytics-0F9D58?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IoT_&_ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
-
-</div>
-
-My learning approach: **Learn → Build → Experiment → Improve.**
-
----
-
-## `05` Certifications & Achievements
-
-- 🏅 AWS Certificate
-- ☁️ Google Cloud Gen AI Academy
-- 💻 Full Stack Web Development Certificate
-- 🚀 Future Interns — Internship Certificate & Letter of Recommendation
-- 🌐 Hack2Skill — Cohort 2
-
----
-
-## `06` GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nairyt45&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A78BFA&icon_color=A78BFA&text_color=E4E4E7&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nairyt45&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A78BFA&text_color=E4E4E7" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=nairyt45&theme=transparent&hide_border=true&background=0D0D12&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" alt="GitHub Streak"/>
+**Highlights:** Daily Study Goal · Streak Tracking · LocalStorage · Chart.js Dashboard
 
 </div>
 
 ---
 
-## `07` GitHub Trophies
+## `04` — Currently Exploring
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nairyt45&theme=discord&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloud%20Computing-Learning-2563EB?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-Developing-06B6D4?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/IoT%20%26%20ESP32-Experimenting-9333EA?style=flat-square&logo=espressif&logoColor=white"/>
 
 </div>
 
 ---
 
-## `08` Contribution Activity
+## `05` — Certifications & Learning
+
+- Google Cloud Gen AI Academy
+- AWS Learning & Certification
+- Full Stack Web Development
+- Future Interns — Full Stack Web Development Internship
+- Hack2Skill Cohort 2
+
+---
+
+## `06` — GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nairyt45&bg_color=0D0D12&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=nairyt45&theme=transparent&hide_border=true&background=0D0D12&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" width="90%" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-## `09` Contribution Snake
+## `07` — GitHub Trophies
+
+<div align="center">
+
+<img src="https://gitshine.com/trophy?username=nairyt45&theme=flat&no-frame=true&row=1&column=7" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## `08` — Contribution Activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/8B5CF6/nairyt45" width="100%" alt="GitHub Contribution Graph"/>
+
+</div>
+
+---
+
+## `09` — Contribution Snake
 
 <div align="center">
 
@@ -172,16 +145,16 @@ My learning approach: **Learn → Build → Experiment → Improve.**
 
 ---
 
-## `10` Let's Connect
+## `10` — Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/nairyt45">
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://nairyt45.github.io/portfolio-projects/">
-  <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 </div>
@@ -190,11 +163,8 @@ My learning approach: **Learn → Build → Experiment → Improve.**
 
 <div align="center">
 
-### `Code • Create • Innovate`
+### ✦ Code. Create. Innovate. Repeat. ✦
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1033,100:09090B&height=100&section=footer" width="100%" alt="Footer"/>
-
-**Building today. Innovating tomorrow.**
+<sub>Building my future, one project at a time.</sub>
 
 </div>
-
