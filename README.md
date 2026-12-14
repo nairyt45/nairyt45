@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/logo.svg" width="110" alt="Nairyt Kundu Logo"/>
+<img src="./assets/nairyt-premium-logo.svg" width="110" alt="Nairyt Kundu Logo"/>
 
 # ✦ Nairyt Kundu
 
@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/Exploring-AI%20%26%20Cloud-2563EB?style=for-the-badge" alt="AI and Cloud"/>
 </p>
 
-<img src="./assets/banner.svg" width="100%" alt="Nairyt Kundu Premium Banner"/>
+<img src="./assets/nairyt-premium-banner.svg" width="100%" alt="Nairyt Kundu Premium Banner"/>
 
 </div>
 
