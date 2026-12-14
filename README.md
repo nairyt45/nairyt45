@@ -66,11 +66,11 @@ A web-based customer relationship management project focused on organizing custo
 <img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel" alt="Mini CRM Live"/>
 </a>
 
-### 🌐 Business Website
+### 🌐 Portfoilo Website
 A responsive business website built to provide a clean layout, modern design and accessible user experience.
 
-<a href="https://nairyt45.github.io/business-web/">
-<img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome" alt="Business Website Live"/>
+<a href="https://nairyt45.github.io/FUTURE_FS_01/">
+<img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome" alt="Portfoilo website Live"/>
 </a>
 
 ### 📚 Smart Study Tracker
